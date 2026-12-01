@@ -3,7 +3,7 @@
      Gestão de resíduos para escolas, indústrias e comunidades
 ==============================================================
 
-Projeto que idealizamos, Daniel de Araujo Felix e Elias Gonçalves da Silva.
+Projeto idealizado por Daniel de Araujo Felix e Elias Gonçalves da Silva.
 Desenvolvemos um site com 4 páginas usando HTML5 e CSS3, sem JavaScript.
 
 
