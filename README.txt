@@ -3,8 +3,8 @@
      Gestão de resíduos para escolas, indústrias e comunidades
 ==============================================================
 
-Projeto idealizado por Daniel de Araujo Felix e Elias Gonçalves da Silva.
-Site de 4 páginas feito com HTML5 e CSS3, sem JavaScript.
+Projeto que idealizamos, Daniel de Araujo Felix e Elias Gonçalves da Silva.
+Desenvolvemos um site com 4 páginas usando HTML5 e CSS3, sem JavaScript.
 
 
 --------------------------------------------------------------
@@ -31,20 +31,19 @@ minúsculas importam em servidores).
 --------------------------------------------------------------
 
 PASSO 1 - Planejamento
-  Os autores do projeto, Daniel e Elias, começaram definindo o
-  tema do site: educação ambiental e gestão de resíduos. Em
-  seguida, escolheram o público (escolas, indústrias e
-  comunidades) e decidiram que o site teria quatro páginas:
+  Começamos definindo o tema do site: educação ambiental e
+  gestão de resíduos. Em seguida, escolhemos o público (escolas,
+  indústrias e comunidades) e decidimos que o site teria quatro páginas:
   Início, Sobre, Ações e Contato.
 
 PASSO 2 - Criação do esqueleto HTML
-  Eles perceberam que todas as páginas teriam a mesma estrutura:
+  Percebemos que todas as páginas teriam a mesma estrutura:
   cabeçalho, menu, conteúdo principal e rodapé. Por isso,
-  montaram primeiro um modelo e depois reaproveitaram esse
+  montamos primeiro um modelo e depois reaproveitamos esse
   esqueleto em cada arquivo, trocando apenas o conteúdo.
 
 PASSO 3 - Escrita do conteúdo de cada página
-  Na sequência, os autores escreveram o conteúdo de cada página:
+  Na sequência, escrevemos o conteúdo de cada página:
     index.html    Boas-vindas, missão, visão e valores.
     sobre.html    Quem criou o projeto, quem pode participar,
                   como funciona e os integrantes.
@@ -53,62 +52,61 @@ PASSO 3 - Escrita do conteúdo de cada página
                   da visita e o formulário de interesse.
 
 PASSO 4 - Criação do CSS único
-  Em vez de estilizar cada página separadamente, os autores
-  criaram um único arquivo, o estilo.css, responsável pela
-  aparência de todo o site. Dessa forma, qualquer mudança de
-  cor ou tamanho feita nele se reflete em todas as páginas.
+  Em vez de estilizar cada página separadamente, criamos um
+  único arquivo, o estilo.css, responsável pela aparência de
+  todo o site. Dessa forma, qualquer mudança de cor ou tamanho
+  feita nele se reflete em todas as páginas.
 
 PASSO 5 - Ligação do CSS ao HTML
-  Dentro do <head> de cada página, foi inserida a linha
+  Dentro do <head> de cada página, inserimos a linha
   <link rel="stylesheet" href="estilo.css">, que conecta o
   HTML ao arquivo de estilos.
 
 PASSO 6 - Ligação das páginas entre si
-  Os autores construíram o menu <nav> com links <a href="...">
-  apontando para os quatro arquivos HTML e repetiram esse menu
+  Construímos o menu <nav> com links <a href="...">
+  apontando para os quatro arquivos HTML e repetimos esse menu
   em todas as páginas, permitindo a navegação por todo o site.
 
 PASSO 7 - Marcação da página atual
-  Em cada página, o link correspondente do menu recebeu o
-  atributo aria-current="page". Com isso, o CSS passou a
+  Em cada página, adicionamos o atributo aria-current="page"
+  ao link correspondente do menu. Com isso, o CSS passou a
   destacar em azul a página em que o visitante está.
 
 PASSO 8 - Organização do layout
-  Para organizar o conteúdo, foram criadas a grade .blocos, de
-  duas colunas, e os cartões .cartao, que guardam cada seção.
-  Depois, na página de contato, os autores optaram por dividir
-  as informações em dois cartões (motivos da visita e
-  informações da visita) e por colocar o formulário ao lado,
-  na coluna da direita. Para isso, criaram a classe
-  .cartao-form.
+  Para organizar o conteúdo, criamos a grade .blocos, com duas
+  colunas, e os cartões .cartao, que guardam cada seção.
+  Depois, na página de contato, optamos por dividir as
+  informações em dois cartões (motivos da visita e informações
+  da visita) e colocar o formulário ao lado, na coluna da
+  direita. Para isso, criamos a classe .cartao-form.
 
 PASSO 9 - Construção do formulário
-  O formulário foi dividido em três grupos com fieldset e
+  Dividimos o formulário em três grupos com fieldset e
   legend: informações da organização, responsável e como
-  deseja ajudar. Cada label foi ligado ao seu campo por meio de
-  for e id, e os campos receberam a classe .campo, enquanto o
-  botão de envio recebeu a classe .botao.
+  deseja ajudar. Associamos cada label ao seu campo por meio
+  de for e id. Também aplicamos a classe .campo aos campos e
+  a classe .botao ao botão de envio.
 
 PASSO 10 - Revisão e correções
-  Depois de pronto, o site foi revisado e os autores fizeram
-  os seguintes ajustes:
-    - Removeram os <span> e <h3> soltos dentro do <ul> em
-      contato.html e passaram a usar <ul> e <li> dentro de um
+  Depois de pronto, revisamos o site e fizemos os seguintes
+  ajustes:
+    - Removemos os <span> e <h3> soltos dentro do <ul> em
+      contato.html e passamos a usar <ul> e <li> dentro de um
       cartão.
-    - Trocaram "font: arial" por "font: inherit" na classe
-      .campo e ajustaram o padding para 11px 12px.
-    - Corrigiram o título da página inicial, que dizia
+    - Trocamos "font: arial" por "font: inherit" na classe
+      .campo e ajustamos o padding para 11px 12px.
+    - Corrigimos o título da página inicial, que dizia
       "PortalEcoEscola", para "EcoEscola".
-    - Adicionaram :focus-visible ao menu e ao botão, para que
+    - Adicionamos :focus-visible ao menu e ao botão, para que
       quem navega pelo teclado veja onde está.
-    - Incluíram uma regra @media para que o site apresente uma
+    - Incluímos uma regra @media para que o site apresente uma
       única coluna em celulares.
 
 PASSO 11 - Conferência final
-  Por fim, os autores verificaram os requisitos obrigatórios:
-  tags semânticas, imagens com texto alternativo, formulário
+  Por fim, verificamos os requisitos obrigatórios: tags
+  semânticas, imagens com texto alternativo, formulário
   acessível com label e for/id, seletores CSS variados e foco
-  visível. Também conferiram se as imagens estavam na mesma
+  visível. Também conferimos se as imagens estavam na mesma
   pasta dos arquivos HTML, com os nomes escritos corretamente.
 
 
