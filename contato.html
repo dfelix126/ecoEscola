@@ -1,92 +1,111 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EcoEscola | Contato</title>
-  <link rel="stylesheet" href="estilo.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoEscola | Contato</title>
+    <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
+    <header>
+        <h1>EcoEscola</h1>
+        <p>Gestão de resíduos para escolas, indústrias e comunidades</p>
+    </header>
 
-  <header>
-    <h1>EcoEscola</h1>
-    <p>Gestão de resíduos para escolas, indústrias e comunidades</p>
-
-    <nav>
-      <ul>
-        <li><a href="index.html">Início</a></li>
-        <li><a href="sobre.html">Sobre o projeto</a></li>
-        <li><a href="acoes.html">Nossas ações</a></li>
+    <nav aria-label="Navegação principal">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="acoes.html">Ações</a></li>
+            <li><a href="contato.html" aria-current="page">Contato</a></li>
         </ul>
     </nav>
-  </header>
 
-  <main>
-    <section class="cartao">
-      <h2>Entre em contato</h2>
-      <p>
-        Preencha o formulário para apresentar sua escola, empresa, indústria
-        ou comunidade e demonstrar interesse no projeto EcoEscola.
-      </p>
+    <main> <div class="blocos">
+        
+        <section class="cartao">
+            <h2>Por que agendar uma visita?</h2>
+            <ul>
+                <li>✔️ Conhecer nossa estrutura e espaços;</li>
+                <li>✔️ Entender a metodologia na prática;</li>
+                <li>✔️ Tirar todas as suas dúvidas;</li>
+                <li>✔️ Receber informações sobre palestras e treinamentos.</li>
+            </ul>
+        
+            <h2>Informações da Visita</h2>
+            <ul> <span aria-hidden="true"></span><h3>📅Dias disponíveis</h3>
+                <p>Segunda a Sexta</p></span>
+                <span aria-hidden="true"></span><h3>🕝Horários</h3></span>
+                <p>8h às 11h | 14h às 16h</p>
+                <span aria-hidden="true"></span><h3>🚩Endereço</h3></span>
+                <p>Rua Paula Gomes, 270 | Edifício Dr. Celso Charuri<br>
+                    📍 São Francisco | Curitiba - PR.</p>
+            </ul>
+        
+        </section>
+        
+        <section class="cartao">
+            <h2>Entre em contato</h2>
+            <p>Preencha os campos abaixo para demonstrar seu interesse no projeto EcoEscola.</p>
 
-      <form>
-        <fieldset>
-          <legend>Sobre a organização</legend>
+            <form class="formulario" action="#" method="post">
+                <fieldset>
+                    <legend>Informações da organização</legend>
+                    <label for="tipo">Tipo de organização:</label>
+                    <select class="campo" id="tipo" name="tipo" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="escola">Escola</option>
+                        <option value="industria">Indústria ou empresa</option>
+                        <option value="associacao">Associação ou cooperativa</option>
+                        <option value="comunidade">Comunidade</option>
+                        <option value="outro">Outro</option>
+                    </select>
 
-          <label for="tipo">Tipo de organização:</label>
-          <select id="tipo" name="tipo" required>
-            <option value="">Selecione uma opção</option>
-            <option value="escola">Escola</option>
-            <option value="industria">Pequena ou média indústria</option>
-            <option value="comunidade">Comunidade ou associação</option>
-            <option value="outro">Outro</option>
-          </select>
+                    <label for="organizacao">Nome da organização:</label>
+                    <input class="campo" type="text" id="organizacao" name="organizacao" required>
 
-          <label for="organizacao">Nome da escola, indústria ou comunidade:</label>
-          <input type="text" id="organizacao" name="organizacao" required>
+                    <label for="cidade">Cidade:</label>
+                    <input class="campo" type="text" id="cidade" name="cidade" required>
+                </fieldset>
 
-          <label for="cidade">Cidade:</label>
-          <input type="text" id="cidade" name="cidade">
-        </fieldset>
+                <fieldset>
+                    <legend>Responsável</legend>
 
-        <fieldset>
-          <legend>Dados da pessoa responsável</legend>
+                    <label for="nome">Nome completo:</label>
+                    <input class="campo" type="text" id="nome" name="nome" required>
 
-          <label for="nome">Nome:</label>
-          <input type="text" id="nome" name="nome" required>
+                    <label for="email">E-mail:</label>
+                    <input class="campo" type="email" id="email" name="email" required>
 
-          <label for="email">E-mail para contato:</label>
-          <input type="email" id="email" name="email" required>
+                    <label for="telefone">Telefone:</label>
+                    <input class="campo" type="tel" id="telefone" name="telefone">
+                </fieldset>
 
-          <label for="telefone">Telefone:</label>
-          <input type="tel" id="telefone" name="telefone">
-        </fieldset>
+                <fieldset>
+                    <legend>Como deseja ajudar?</legend>
 
-        <fieldset>
-          <legend>Como podemos ajudar?</legend>
+                    <label for="interesse">Área de interesse:</label>
+                    <select class="campo" id="interesse" name="interesse" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="palestras">Palestras e atividades educativas</option>
+                        <option value="coleta">Coleta seletiva</option>
+                        <option value="parceria">Parceria com o projeto</option>
+                        <option value="voluntariado">Trabalho voluntário</option>
+                        <option value="outro">Outra forma de participação</option>
+                    </select>
 
-          <label for="interesse">Como gostaria de participar?</label>
-          <select id="interesse" name="interesse" required>
-            <option value="">Selecione uma opção</option>
-            <option value="palestra">Receber uma atividade ou palestra</option>
-            <option value="coleta">Conversar sobre pontos de coleta</option>
-            <option value="parceria">Propor uma parceria</option>
-            <option value="informacoes">Receber mais informações</option>
-            <option value="outro">Outro interesse</option>
-          </select>
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea class="campo" id="mensagem" name="mensagem" rows="5" placeholder="Conte como gostaria de participar."></textarea>
+                </fieldset>
 
-          <label for="mensagem">Conte um pouco sobre o que precisa:</label>
-          <textarea id="mensagem" name="mensagem" rows="5"></textarea>
-        </fieldset>
+                <button class="botao" type="submit">Enviar cadastro</button>
+            </form>
+        </section>
+        </div>
+    </main>
 
-        <button type="submit">Enviar cadastro</button>
-      </form>
-    </section>
-  </main>
-
-  <footer>
-    <p>EcoEscola — Educação ambiental para escolas, indústrias e comunidades.</p>
-  </footer>
-
+    <footer>
+        <p>EcoEscola — Educação ambiental e sustentabilidade.</p>
+    </footer>
 </body>
 </html>
